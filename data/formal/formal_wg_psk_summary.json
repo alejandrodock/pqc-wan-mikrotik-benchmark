@@ -1,0 +1,100 @@
+{
+  "timestamp_utc": "2026-12-27T16:12:16.184579+00:00",
+  "scenario": "MikroTik CHR 7.26rc4 <-> Linux ns-server WireGuard + 256-bit PSK (Noise_IKpsk2)",
+  "n_runs": 500,
+  "profiles": {
+    "W1_fiber": {
+      "ping_success": 500,
+      "ping_completion_pct": 100.0,
+      "wire_handshake_ms": {
+        "n": 500,
+        "median_ms": 10.841,
+        "mean_ms": 10.928,
+        "stdev_ms": 0.36,
+        "p95_ms": 11.364,
+        "p99_ms": 11.85,
+        "min_ms": 10.561,
+        "max_ms": 16.087
+      },
+      "ping_plus_handshake_wall_ms": {
+        "n": 500,
+        "median_ms": 27.432,
+        "mean_ms": 27.91,
+        "stdev_ms": 2.35,
+        "p95_ms": 29.955,
+        "p99_ms": 33.686,
+        "min_ms": 26.328,
+        "max_ms": 62.939
+      },
+      "type1_frame_bytes": 190,
+      "type2_frame_bytes": 134,
+      "handshake_total_wire_bytes": 324,
+      "handshake_init_retransmissions": 0,
+      "ip_fragments": 0,
+      "tunnel_tcp_throughput_mbps": 849.05,
+      "tunnel_tcp_retransmits": 289
+    },
+    "W2_rural4g": {
+      "ping_success": 477,
+      "ping_completion_pct": 95.4,
+      "wire_handshake_ms": {
+        "n": 486,
+        "median_ms": 80.924,
+        "mean_ms": 83.226,
+        "stdev_ms": 47.366,
+        "p95_ms": 81.448,
+        "p99_ms": 81.753,
+        "min_ms": 80.681,
+        "max_ms": 1124.493
+      },
+      "ping_plus_handshake_wall_ms": {
+        "n": 477,
+        "median_ms": 168.079,
+        "mean_ms": 280.352,
+        "stdev_ms": 764.698,
+        "p95_ms": 171.955,
+        "p99_ms": 5518.712,
+        "min_ms": 166.88,
+        "max_ms": 5637.651
+      },
+      "type1_frame_bytes": 190,
+      "type2_frame_bytes": 134,
+      "handshake_total_wire_bytes": 324,
+      "handshake_init_retransmissions": 0,
+      "ip_fragments": 0,
+      "tunnel_tcp_throughput_mbps": 6.81,
+      "tunnel_tcp_retransmits": 64
+    },
+    "W3_satellite": {
+      "ping_success": 453,
+      "ping_completion_pct": 90.6,
+      "wire_handshake_ms": {
+        "n": 477,
+        "median_ms": 351.359,
+        "mean_ms": 352.748,
+        "stdev_ms": 60.472,
+        "p95_ms": 352.071,
+        "p99_ms": 352.776,
+        "min_ms": 0.424,
+        "max_ms": 1535.811
+      },
+      "ping_plus_handshake_wall_ms": {
+        "n": 453,
+        "median_ms": 708.816,
+        "mean_ms": 980.673,
+        "stdev_ms": 1160.99,
+        "p95_ms": 3432.944,
+        "p99_ms": 6076.323,
+        "min_ms": 707.188,
+        "max_ms": 6182.089
+      },
+      "type1_frame_bytes": 190,
+      "type2_frame_bytes": 134,
+      "handshake_total_wire_bytes": 324,
+      "handshake_init_retransmissions": 0,
+      "ip_fragments": 0,
+      "tunnel_tcp_throughput_mbps": 1.18,
+      "tunnel_tcp_retransmits": 33
+    }
+  }
+}

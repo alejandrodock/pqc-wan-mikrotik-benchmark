@@ -1,0 +1,42 @@
+=== FORMAL CAMPAIGN ENVIRONMENT MANIFEST ===
+Sun Dec 27 01:26:53 AM UTC 2026
+Kernel: Linux pqc-lab 6.12.122+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.122-1 (2026-12-15) x86_64 GNU/Linux
+OpenSSL: OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+OpenSSH: OpenSSH_10.0p2 Debian-7+deb13u4, OpenSSL 3.5.10 1 Dec 2026
+strongSwan: strongSwan 6.2.0 swanctl
+tshark: TShark (Wireshark) 4.4.19.
+Python: Python 3.13.5
+tcp_no_metrics_save (client): 1
+tcp_no_metrics_save (server): 1
+tcp_mtu_probing (client): 0
+1868ec2a82cfe81dcad42784d23e2203253b9e19867f36ff97192808b1a0ef73  /opt/pqc_lab/scripts/06_bench_tls_ssh.py
+354833876b91455d1288379b424f0352fbd4588ff695c15881ee133cd9a54907  /opt/pqc_lab/scripts/07_bench_vpn_ipsec_wg.py
+1509dfda52f278079172d48994d4d5142b46af0ded5c6ffd7061eae7f2368160  /opt/pqc_lab/scripts/08_linux_cpe_wg_h4_runner.py
+7895f371254a59441a1d112a0e7fae55a10fff06c7f42aae099eeea91fdd1436  /opt/pqc_lab/bin/tls_bench_client
+4ff4abcde1041d826bdb359cfb00e7d56d90258571c9a3e5edfd613f9a4e8946  /opt/pqc_lab/bin/tls_bench_server
+
+=== MIKROTIK CHR-PQC-LAB ===
+                   uptime: 22m59s                                   
+                  version: 7.26rc4                                  
+               build-time: 2026-12-22 11:26:36                      
+          minimum-version: 7.1                                      
+              free-memory: 12.9MiB                                  
+             total-memory: 256.0MiB                                 
+                      cpu: AMD                                      
+                cpu-count: 1                                        
+            cpu-frequency: 3037MHz                                  
+                 cpu-load: 1%                                       
+           free-hdd-space: 68.2MiB                                  
+          total-hdd-space: 89.2MiB                                  
+  write-sect-since-reboot: 1128                                     
+         write-sect-total: 1128                                     
+        architecture-name: x86_64                                   
+               board-name: CHR Microsoft Corporation Virtual Machine
+                 platform: MikroTik                                 
+
+         system-id: hhPNL5W+GTF        
+             level: p1                 
+  limited-upgrades: no                 
+   next-renewal-at: 2027-01-25 23:23:39
+       deadline-at: 2027-02-24 23:23:39
+

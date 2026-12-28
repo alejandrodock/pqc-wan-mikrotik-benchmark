@@ -1,0 +1,81 @@
+================================================================================
+EMPIRICAL EVIDENCE: IKEv2 PPK STANDARDS SPLIT (RFC 9867 vs. RFC 8784)
+MikroTik RouterOS 7.26rc4 (CHR-PQC-Lab) <-> strongSwan 6.2.0 (Debian 13.8)
+Date: 2026-12-27 UTC | Lab: Idea 1 — IEEE Communications Magazine (2027)
+================================================================================
+
+1. CONTROL TEST (Classic IKEv2, ppk=no) — PASSED 100%
+--------------------------------------------------------------------------------
+- MikroTik CHR-PQC-Lab (10.20.1.1, id=fqdn:cli-chr) <-> strongSwan 6.2.0 (10.30.1.2, id=fqdn:srv-chr)
+- Proposal: IKE:AES_CBC_256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048 | ESP:AES_CBC_256/HMAC_SHA2_256_128
+- Result: IKE_SA + CHILD_SA ESTABLISHED; encrypted ICMP ping avg-rtt=626 us (3/3 after SA setup).
+- Proves routing, firewall, NAT-T, identities, and IKE PSK authentication are 100% functional.
+
+2. SOURCE-CODE PROOF: strongSwan 6.2.0 (/opt/pqc_lab/src/strongswan-6.2.0/src/libcharon/encoding/payloads/notify_payload.h:164-179)
+--------------------------------------------------------------------------------
+  /* Use Postquantum Preshared Key, RFC 8784 */
+  USE_PPK = 16435,                       // 0x4033
+  /* Postquantum Preshared Key Identity, RFC 8784 */
+  PPK_IDENTITY = 16436,                  // 0x4034
+  /* No Postquantum Preshared Key Auth, RFC 8784 */
+  NO_PPK_AUTH = 16437,                   // 0x4035
+  /* IKEv2 Intermediate Exchanges, RFC 9242 */
+  INTERMEDIATE_EXCHANGE_SUPPORTED = 16438, // 0x4036
+  /* multiple key exchanges, RFC 9370 */
+  ADDITIONAL_KEY_EXCHANGE = 16441,       // 0x4039
+  /* Resource info for CHILD_SAs, RFC 9611 */
+  SA_RESOURCE_INFO = 16444,              // 0x403c
+  // --> NOT IMPLEMENTED: USE_PPK_INT = 16445 (0x403d, RFC 9867)!
+
+3. DIRECTION 1: MikroTik RouterOS 7.26rc4 (Initiator, ppk=psk OR ppk=psk-ike-initial)
+                -> strongSwan 6.2.0 (Responder, ppk_required=yes)
+--------------------------------------------------------------------------------
+[MikroTik CHR 7.26rc4 log]:
+  ipsec adding notify: IKEV2_FRAGMENTATION_SUPPORTED       (0x402e / 16430)
+  ipsec adding notify: INTERMEDIATE_EXCHANGE_SUPPORTED     (0x4036 / 16438)
+  ipsec adding notify: USE_PPK_INT                         (0x403d / 16445, RFC 9867)
+  ipsec <- ike2 request, exchange: SA_INIT:0 10.30.1.2[4500] (392 bytes)
+  ipsec -> ike2 reply, exchange: SA_INIT:0 10.30.1.2[4500] (400 bytes)
+  ipsec   notify: IKEV2_FRAGMENTATION_SUPPORTED
+  ipsec   notify: CHILDLESS_IKEV2_SUPPORTED
+  ipsec   notify: MULTIPLE_AUTH_SUPPORTED
+  ipsec,error ppk: peer did not agree on PPK use
+  ipsec adding notify: NO_PROPOSAL_CHOSEN
+
+[strongSwan 6.2.0 charon.log]:
+  14[NET] received packet: from 10.20.1.1[4500] to 10.30.1.2[4500] (392 bytes)
+  14[ENC] parsed IKE_SA_INIT request 0 [ SA KE No N(FRAG_SUP) N(IKE_INT_SUP) N((16445)) ]
+  14[IKE] 10.20.1.1 is initiating IKE_SA (unnamed)[5]
+  14[CFG] selected proposal: IKE:AES_CBC_256/HMAC_SHA2_256_128/PRF_HMAC_SHA2_256/MODP_2048
+  14[ENC] generating IKE_SA_INIT response 0 [ SA KE No N(FRAG_SUP) N(CHDLESS_SUP) N(MULT_AUTH) ]
+  06[ENC] parsed IKE_SA_INIT response 0 [ N(NO_PROP) ]
+
+4. DIRECTION 2: strongSwan 6.2.0 (Initiator, ppk_required=yes)
+                -> MikroTik RouterOS 7.26rc4 (Responder, ppk=psk OR ppk=psk-ike-initial)
+--------------------------------------------------------------------------------
+[strongSwan 6.2.0 charon.log]:
+  16[IKE] initiating IKE_SA ike-chr-rfc8784[6] to 10.20.1.1
+  16[ENC] generating IKE_SA_INIT request 0 [ SA KE No N(NATD_S_IP) N(NATD_D_IP) N(FRAG_SUP) N(HASH_ALG) N(REDIR_SUP) N(USE_PPK) ]
+  16[NET] sending packet: from 10.30.1.2[500] to 10.20.1.1[500] (472 bytes)
+  05[NET] received packet: from 10.20.1.1[500] to 10.30.1.2[500] (36 bytes)
+  05[ENC] parsed IKE_SA_INIT response 0 [ N(NO_PROP) ]
+  05[IKE] received NO_PROPOSAL_CHOSEN notify error
+
+[MikroTik CHR 7.26rc4 log]:
+  ipsec   notify: NAT_DETECTION_SOURCE_IP
+  ipsec   notify: NAT_DETECTION_DESTINATION_IP
+  ipsec   notify: IKEV2_FRAGMENTATION_SUPPORTED
+  ipsec   notify: SIGNATURE_HASH_ALGORITHMS
+  ipsec   notify: REDIRECT_SUPPORTED
+  ipsec   notify: unknown 0x4033                           (16435 = RFC 8784 USE_PPK!)
+  ipsec,error ppk: peer did not advertise ppk use
+  ipsec reply notify: NO_PROPOSAL_CHOSEN
+  ipsec adding notify: NO_PROPOSAL_CHOSEN
+
+5. ADDITIONAL ROUTEROS 7.26rc4 CLI CONSTRAINTS VERIFIED EMPIRICALLY
+--------------------------------------------------------------------------------
+- /ip/ipsec/profile ppk enum: {no | psk | psk-ike-initial | qkd} (all non-'no' modes emit USE_PPK_INT 0x403d, RFC 9867).
+- /ip/ipsec/key/psk/add: enforces id length >= 16 characters AND hex key length >= 128 bytes (256 hex chars).
+- /ip/ipsec/peer ppk-secret: static fallback secret (id = static-ppk-secret), inactive when profile ppk=no.
+- No RFC 9370 (ML-KEM) and no RFC 8784 (USE_PPK 0x4033) backward-compatibility mode exists in RouterOS 7.26rc4.
+================================================================================

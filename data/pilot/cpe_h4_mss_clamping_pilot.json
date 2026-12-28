@@ -1,0 +1,834 @@
+{
+  "pmtu1420_normal_mssOFF": {
+    "label": "pmtu1420_normal_mssOFF",
+    "timestamp_utc": "2026-12-27T01:14:06.060206+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1420,
+    "pmtu_blackhole": false,
+    "mikrotik_mss_clamp": "OFF",
+    "observed_syn_mss_c2s_on_wan": [
+      1460
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 30,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 257.842,
+          "mean_ms": 276.677,
+          "stdev_ms": 73.481,
+          "p95_ms": 345.986,
+          "p99_ms": 502.961,
+          "min_ms": 255.267,
+          "max_ms": 542.205
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 338.953,
+          "mean_ms": 627.558,
+          "stdev_ms": 639.257,
+          "p95_ms": 1754.252,
+          "p99_ms": 2328.581,
+          "min_ms": 337.125,
+          "max_ms": 2472.163
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 11,
+          "median_ms": 327.86,
+          "mean_ms": 521.837,
+          "stdev_ms": 643.398,
+          "p95_ms": 1395.398,
+          "p99_ms": 2248.483,
+          "min_ms": 326.7,
+          "max_ms": 2461.754
+        },
+        "mean_tcp_retrans_completed": 3.545,
+        "mean_tcp_retrans_all": 2.632,
+        "icmp_frag_needed_seen_at_client": 15
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 423.865,
+          "mean_ms": 647.1,
+          "stdev_ms": 411.177,
+          "p95_ms": 1505.63,
+          "p99_ms": 1642.766,
+          "min_ms": 419.297,
+          "max_ms": 1677.05
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 12,
+          "median_ms": 409.801,
+          "mean_ms": 562.53,
+          "stdev_ms": 329.055,
+          "p95_ms": 1228.05,
+          "p99_ms": 1381.588,
+          "min_ms": 408.856,
+          "max_ms": 1419.973
+        },
+        "mean_tcp_retrans_completed": 6.75,
+        "mean_tcp_retrans_all": 5.647,
+        "icmp_frag_needed_seen_at_client": 15
+      }
+    }
+  },
+  "pmtu1420_normal_mssON": {
+    "label": "pmtu1420_normal_mssON",
+    "timestamp_utc": "2026-12-27T01:14:38.310390+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1420,
+    "pmtu_blackhole": false,
+    "mikrotik_mss_clamp": "ON_explicit_1380",
+    "observed_syn_mss_c2s_on_wan": [
+      1380
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 259.525,
+          "mean_ms": 534.742,
+          "stdev_ms": 678.816,
+          "p95_ms": 1721.003,
+          "p99_ms": 2575.425,
+          "min_ms": 255.006,
+          "max_ms": 2789.031
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.267,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 260.108,
+          "mean_ms": 359.026,
+          "stdev_ms": 279.81,
+          "p95_ms": 902.386,
+          "p99_ms": 1190.441,
+          "min_ms": 255.217,
+          "max_ms": 1262.455
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.267,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 340.961,
+          "mean_ms": 521.192,
+          "stdev_ms": 614.541,
+          "p95_ms": 1284.804,
+          "p99_ms": 2434.133,
+          "min_ms": 338.164,
+          "max_ms": 2721.465
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.133,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  },
+  "pmtu1420_blackhole_mssOFF": {
+    "label": "pmtu1420_blackhole_mssOFF",
+    "timestamp_utc": "2026-12-27T01:15:37.815764+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1420,
+    "pmtu_blackhole": true,
+    "mikrotik_mss_clamp": "OFF",
+    "observed_syn_mss_c2s_on_wan": [
+      1460
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 5,
+        "n_ok": 4,
+        "n_fail_or_timeout": 1,
+        "completion_pct": 80.0,
+        "client_wall_ms": {
+          "n": 4,
+          "median_ms": 256.87,
+          "mean_ms": 256.992,
+          "stdev_ms": 1.122,
+          "p95_ms": 258.237,
+          "p99_ms": 258.364,
+          "min_ms": 255.833,
+          "max_ms": 258.396
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.2,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 5,
+        "n_ok": 0,
+        "n_fail_or_timeout": 5,
+        "completion_pct": 0.0,
+        "client_wall_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 5.6,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 5,
+        "n_ok": 0,
+        "n_fail_or_timeout": 5,
+        "completion_pct": 0.0,
+        "client_wall_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 3.625,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  },
+  "pmtu1420_blackhole_mssON": {
+    "label": "pmtu1420_blackhole_mssON",
+    "timestamp_utc": "2026-12-27T01:16:08.865331+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1420,
+    "pmtu_blackhole": true,
+    "mikrotik_mss_clamp": "ON_explicit_1380",
+    "observed_syn_mss_c2s_on_wan": [
+      1380
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 257.874,
+          "mean_ms": 386.047,
+          "stdev_ms": 299.104,
+          "p95_ms": 986.333,
+          "p99_ms": 1220.91,
+          "min_ms": 254.419,
+          "max_ms": 1279.554
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.188,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 14,
+        "n_fail_or_timeout": 1,
+        "completion_pct": 93.33,
+        "client_wall_ms": {
+          "n": 14,
+          "median_ms": 258.7,
+          "mean_ms": 320.795,
+          "stdev_ms": 182.841,
+          "p95_ms": 625.577,
+          "p99_ms": 866.781,
+          "min_ms": 256.794,
+          "max_ms": 927.082
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.412,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 341.393,
+          "mean_ms": 364.557,
+          "stdev_ms": 51.223,
+          "p95_ms": 462.637,
+          "p99_ms": 500.106,
+          "min_ms": 338.269,
+          "max_ms": 509.473
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.118,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  },
+  "pmtu1280_normal_mssOFF": {
+    "label": "pmtu1280_normal_mssOFF",
+    "timestamp_utc": "2026-12-27T01:16:37.565077+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1280,
+    "pmtu_blackhole": false,
+    "mikrotik_mss_clamp": "OFF",
+    "observed_syn_mss_c2s_on_wan": [
+      1460
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 31,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 299.201,
+          "mean_ms": 344.732,
+          "stdev_ms": 122.847,
+          "p95_ms": 627.934,
+          "p99_ms": 675.001,
+          "min_ms": 296.016,
+          "max_ms": 686.768
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.062,
+        "icmp_frag_needed_seen_at_client": 1
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 341.147,
+          "mean_ms": 394.842,
+          "stdev_ms": 145.489,
+          "p95_ms": 704.242,
+          "p99_ms": 810.21,
+          "min_ms": 337.083,
+          "max_ms": 836.702
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 15,
+          "median_ms": 327.702,
+          "mean_ms": 387.267,
+          "stdev_ms": 163.83,
+          "p95_ms": 714.888,
+          "p99_ms": 868.928,
+          "min_ms": 326.998,
+          "max_ms": 907.438
+        },
+        "mean_tcp_retrans_completed": 3.267,
+        "mean_tcp_retrans_all": 3.267,
+        "icmp_frag_needed_seen_at_client": 15
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 422.254,
+          "mean_ms": 443.343,
+          "stdev_ms": 35.768,
+          "p95_ms": 500.985,
+          "p99_ms": 501.433,
+          "min_ms": 419.779,
+          "max_ms": 501.545
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 12,
+          "median_ms": 411.101,
+          "mean_ms": 437.018,
+          "stdev_ms": 38.859,
+          "p95_ms": 490.587,
+          "p99_ms": 490.761,
+          "min_ms": 409.205,
+          "max_ms": 490.804
+        },
+        "mean_tcp_retrans_completed": 2.083,
+        "mean_tcp_retrans_all": 2,
+        "icmp_frag_needed_seen_at_client": 15
+      }
+    }
+  },
+  "pmtu1280_normal_mssON": {
+    "label": "pmtu1280_normal_mssON",
+    "timestamp_utc": "2026-12-27T01:17:03.561236+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1280,
+    "pmtu_blackhole": false,
+    "mikrotik_mss_clamp": "ON_explicit_1240",
+    "observed_syn_mss_c2s_on_wan": [
+      1240
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 258.176,
+          "mean_ms": 257.967,
+          "stdev_ms": 1.082,
+          "p95_ms": 259.538,
+          "p99_ms": 259.897,
+          "min_ms": 256.408,
+          "max_ms": 259.986
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 259.008,
+          "mean_ms": 364.117,
+          "stdev_ms": 313.364,
+          "p95_ms": 904.979,
+          "p99_ms": 1321.756,
+          "min_ms": 255.848,
+          "max_ms": 1425.951
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.267,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 341.678,
+          "mean_ms": 381.959,
+          "stdev_ms": 118.579,
+          "p95_ms": 533.583,
+          "p99_ms": 745.939,
+          "min_ms": 338.087,
+          "max_ms": 799.028
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 1,
+          "median_ms": 407.952,
+          "mean_ms": 407.952,
+          "stdev_ms": 0.0,
+          "p95_ms": 407.952,
+          "p99_ms": 407.952,
+          "min_ms": 407.952,
+          "max_ms": 407.952
+        },
+        "mean_tcp_retrans_completed": 0,
+        "mean_tcp_retrans_all": 0.133,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  },
+  "pmtu1280_blackhole_mssOFF": {
+    "label": "pmtu1280_blackhole_mssOFF",
+    "timestamp_utc": "2026-12-27T01:18:19.985112+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1280,
+    "pmtu_blackhole": true,
+    "mikrotik_mss_clamp": "OFF",
+    "observed_syn_mss_c2s_on_wan": [
+      1460
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 5,
+        "n_ok": 0,
+        "n_fail_or_timeout": 5,
+        "completion_pct": 0.0,
+        "client_wall_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 5,
+        "n_ok": 0,
+        "n_fail_or_timeout": 5,
+        "completion_pct": 0.0,
+        "client_wall_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 5.6,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 5,
+        "n_ok": 0,
+        "n_fail_or_timeout": 5,
+        "completion_pct": 0.0,
+        "client_wall_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 3.625,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  },
+  "pmtu1280_blackhole_mssON": {
+    "label": "pmtu1280_blackhole_mssON",
+    "timestamp_utc": "2026-12-27T01:18:50.138859+00:00",
+    "wan_profile": "W2_rural4g",
+    "wan_mtu": 1280,
+    "pmtu_blackhole": true,
+    "mikrotik_mss_clamp": "ON_explicit_1240",
+    "observed_syn_mss_c2s_on_wan": [
+      1240
+    ],
+    "observed_synack_mss_s2c_on_wan": [
+      1460
+    ],
+    "icmp_frag_needed_on_wan": 0,
+    "suites": {
+      "tls_classic_x25519_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 257.66,
+          "mean_ms": 353.56,
+          "stdev_ms": 277.319,
+          "p95_ms": 852.991,
+          "p99_ms": 1194.327,
+          "min_ms": 256.543,
+          "max_ms": 1279.661
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.062,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_hybrid_rfc10024_ecdsa": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 257.652,
+          "mean_ms": 340.179,
+          "stdev_ms": 318.739,
+          "p95_ms": 631.903,
+          "p99_ms": 1320.243,
+          "min_ms": 255.316,
+          "max_ms": 1492.328
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.25,
+        "icmp_frag_needed_seen_at_client": 0
+      },
+      "tls_fullpq_mldsa65_3cert": {
+        "n_attempted": 15,
+        "n_ok": 15,
+        "n_fail_or_timeout": 0,
+        "completion_pct": 100.0,
+        "client_wall_ms": {
+          "n": 15,
+          "median_ms": 339.945,
+          "mean_ms": 600.353,
+          "stdev_ms": 682.814,
+          "p95_ms": 1812.991,
+          "p99_ms": 2668.862,
+          "min_ms": 337.761,
+          "max_ms": 2882.83
+        },
+        "wire_syn_to_appdata_ms": {
+          "n": 0,
+          "median_ms": null,
+          "mean_ms": null,
+          "stdev_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "mean_tcp_retrans_completed": null,
+        "mean_tcp_retrans_all": 0.722,
+        "icmp_frag_needed_seen_at_client": 0
+      }
+    }
+  }
+}

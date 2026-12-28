@@ -1,0 +1,358 @@
+{
+  "tag": "formal_ssh",
+  "timestamp_utc": "2026-12-27T07:33:21.692917+00:00",
+  "runs_per_cell": 500,
+  "results": [
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_classic_curve25519",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 253.924,
+      "median_ci95": [
+        253.766,
+        254.131
+      ],
+      "iqr_ms": 3.78,
+      "p95_ms": 259.597,
+      "p95_ci95": [
+        258.786,
+        260.824
+      ],
+      "p99_ms": 265.851,
+      "p99_ci95": [
+        262.409,
+        272.727
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 2333.0,
+        "median_bytes_s2c": 2561.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_classic_curve25519_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_hybrid_rfc10042",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 254.437,
+      "median_ci95": [
+        254.199,
+        254.603
+      ],
+      "iqr_ms": 3.121,
+      "p95_ms": 259.663,
+      "p95_ci95": [
+        258.985,
+        260.211
+      ],
+      "p99_ms": 261.798,
+      "p99_ci95": [
+        260.575,
+        265.64
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 3517.0,
+        "median_bytes_s2c": 3649.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 13.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_hybrid_rfc10042_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_classic_curve25519",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 1034.586,
+      "median_ci95": [
+        1034.176,
+        1035.185
+      ],
+      "iqr_ms": 105.812,
+      "p95_ms": 2062.777,
+      "p95_ci95": [
+        2025.69,
+        2345.979
+      ],
+      "p99_ms": 5714.332,
+      "p99_ci95": [
+        3253.363,
+        6828.963
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 2333.0,
+        "median_bytes_s2c": 2561.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.542,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_classic_curve25519_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_hybrid_rfc10042",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 1035.403,
+      "median_ci95": [
+        1034.857,
+        1036.415
+      ],
+      "iqr_ms": 244.75,
+      "p95_ms": 2263.041,
+      "p95_ci95": [
+        2055.294,
+        2458.843
+      ],
+      "p99_ms": 3941.672,
+      "p99_ci95": [
+        3062.844,
+        10588.297
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 3517.0,
+        "median_bytes_s2c": 3649.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 13.0,
+        "mean_retrans_per_hs": 0.592,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_hybrid_rfc10042_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_classic_curve25519",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 1035.294,
+      "median_ci95": [
+        1034.514,
+        1036.017
+      ],
+      "iqr_ms": 266.31,
+      "p95_ms": 2060.299,
+      "p95_ci95": [
+        2041.563,
+        2264.778
+      ],
+      "p99_ms": 3345.936,
+      "p99_ci95": [
+        2349.18,
+        10771.201
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 2333.0,
+        "median_bytes_s2c": 2561.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.574,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_classic_curve25519_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_hybrid_rfc10042",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 1035.628,
+      "median_ci95": [
+        1034.96,
+        1036.163
+      ],
+      "iqr_ms": 255.766,
+      "p95_ms": 2061.645,
+      "p95_ci95": [
+        2043.332,
+        2261.019
+      ],
+      "p99_ms": 3567.552,
+      "p99_ci95": [
+        2470.255,
+        4026.496
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 3517.0,
+        "median_bytes_s2c": 3649.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 13.0,
+        "mean_retrans_per_hs": 0.638,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_hybrid_rfc10042_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_classic_curve25519",
+      "profile": "W3_satellite",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 497,
+      "fail": 3,
+      "median_ms": 4361.382,
+      "median_ci95": [
+        4018.801,
+        4661.384
+      ],
+      "iqr_ms": 1629.051,
+      "p95_ms": 10881.869,
+      "p95_ci95": [
+        9677.072,
+        12357.794
+      ],
+      "p99_ms": 38508.601,
+      "p99_ci95": [
+        15243.685,
+        61800.847
+      ],
+      "pcap": {
+        "streams_captured": 502,
+        "median_bytes_c2s": 2333.0,
+        "median_bytes_s2c": 2561.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 1.49601593625498,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_classic_curve25519_W3_satellite_pmtu1420.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_hybrid_rfc10042",
+      "profile": "W3_satellite",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 498,
+      "fail": 2,
+      "median_ms": 4361.338,
+      "median_ci95": [
+        4013.419,
+        4536.928
+      ],
+      "iqr_ms": 1490.939,
+      "p95_ms": 10882.667,
+      "p95_ci95": [
+        9241.044,
+        12513.9
+      ],
+      "p99_ms": 31838.603,
+      "p99_ci95": [
+        18916.234,
+        48314.556
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 3517.0,
+        "median_bytes_s2c": 3649.0,
+        "median_segs_c2s": 12.0,
+        "median_segs_s2c": 13.0,
+        "mean_retrans_per_hs": 1.472,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_hybrid_rfc10042_W3_satellite_pmtu1420.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_classic_curve25519",
+      "profile": "W3_satellite",
+      "pmtu": 1280,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "median_ms": 4309.776,
+      "median_ci95": [
+        3974.303,
+        4615.526
+      ],
+      "iqr_ms": 1611.316,
+      "p95_ms": 11077.316,
+      "p95_ci95": [
+        9108.786,
+        12498.158
+      ],
+      "p99_ms": 30529.713,
+      "p99_ci95": [
+        15369.885,
+        66369.028
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 2333.0,
+        "median_bytes_s2c": 2561.0,
+        "median_segs_c2s": 13.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 1.4,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_classic_curve25519_W3_satellite_pmtu1280.csv"
+    },
+    {
+      "protocol": "SSHv2",
+      "config": "ssh_hybrid_rfc10042",
+      "profile": "W3_satellite",
+      "pmtu": 1280,
+      "runs": 500,
+      "ok": 498,
+      "fail": 2,
+      "median_ms": 4411.728,
+      "median_ci95": [
+        3976.062,
+        4664.267
+      ],
+      "iqr_ms": 1481.271,
+      "p95_ms": 12046.839,
+      "p95_ci95": [
+        9319.96,
+        14362.451
+      ],
+      "p99_ms": 40148.597,
+      "p99_ci95": [
+        22670.136,
+        72733.1
+      ],
+      "pcap": {
+        "streams_captured": 500,
+        "median_bytes_c2s": 3517.0,
+        "median_bytes_s2c": 3649.0,
+        "median_segs_c2s": 14.0,
+        "median_segs_s2c": 13.0,
+        "mean_retrans_per_hs": 1.594,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ssh_ssh_hybrid_rfc10042_W3_satellite_pmtu1280.csv"
+    }
+  ],
+  "last_updated_utc": "2026-12-27T11:55:52.146905+00:00"
+}

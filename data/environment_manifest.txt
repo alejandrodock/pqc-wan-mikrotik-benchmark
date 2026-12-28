@@ -1,0 +1,13 @@
+timestamp_utc=2026-12-26T23:44:47Z
+kernel=Linux pqc-lab 6.12.122+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.122-1 (2026-12-15) x86_64 GNU/Linux
+debian_version=13.8
+openssl=OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+openssl_providers=Providers:   default     name: OpenSSL Default Provider     version: 3.5.10     status: active 
+openssh=OpenSSH_10.0p2 Debian-7+deb13u4, OpenSSL 3.5.10 1 Dec 2026
+strongswan=agent plugin requires CAP_SETUID/CAP_SETGID capability
+plugin 'agent': failed to load - agent_plugin_create returned NULL
+strongSwan swanctl 6.0.1
+wireguard=wireguard-tools v1.0.20210914 - https://git.zx2c4.com/wireguard-tools/
+tc=tc utility, iproute2-6.15.0, libbpf 1.5.0
+tshark=TShark (Wireshark) 4.4.19.
+python3=Python 3.13.5

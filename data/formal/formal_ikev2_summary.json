@@ -1,0 +1,368 @@
+{
+  "tag": "formal_ikev2",
+  "timestamp_utc": "2026-12-27T11:56:53.646332+00:00",
+  "runs_per_cell": 500,
+  "results": [
+    {
+      "protocol": "IKEv2",
+      "config": "ike-classic",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 38.917,
+      "median_ci95": [
+        38.839,
+        39.007
+      ],
+      "iqr_ms": 1.525,
+      "p95_ms": 44.386,
+      "p95_ci95": [
+        43.854,
+        44.884
+      ],
+      "p99_ms": 45.747,
+      "p99_ci95": [
+        45.241,
+        45.833
+      ],
+      "avg_pkts_per_sa": 6.0,
+      "avg_bytes_per_sa": 973.0,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-classic_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc8784-ppk",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 39.293,
+      "median_ci95": [
+        39.168,
+        39.389
+      ],
+      "iqr_ms": 2.214,
+      "p95_ms": 44.501,
+      "p95_ci95": [
+        44.157,
+        44.805
+      ],
+      "p99_ms": 45.801,
+      "p99_ci95": [
+        45.169,
+        46.502
+      ],
+      "avg_pkts_per_sa": 6.0,
+      "avg_bytes_per_sa": 1012.0,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc8784-ppk_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc9370-mlkem768",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "median_ms": 51.815,
+      "median_ci95": [
+        51.724,
+        51.93
+      ],
+      "iqr_ms": 2.351,
+      "p95_ms": 57.244,
+      "p95_ci95": [
+        56.934,
+        57.734
+      ],
+      "p99_ms": 59.639,
+      "p99_ci95": [
+        58.016,
+        62.642
+      ],
+      "avg_pkts_per_sa": 9.0,
+      "avg_bytes_per_sa": 3511.0,
+      "avg_inter_pkts": 3.0,
+      "avg_skf_frags": 2.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc9370-mlkem768_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-classic",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 498,
+      "fail": 2,
+      "median_ms": 181.777,
+      "median_ci95": [
+        181.514,
+        181.987
+      ],
+      "iqr_ms": 2.826,
+      "p95_ms": 1183.721,
+      "p95_ci95": [
+        188.098,
+        2680.788
+      ],
+      "p99_ms": 4931.839,
+      "p99_ci95": [
+        2683.784,
+        4934.083
+      ],
+      "avg_pkts_per_sa": 6.11,
+      "avg_bytes_per_sa": 1001.8,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-classic_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc8784-ppk",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 497,
+      "fail": 3,
+      "median_ms": 182.246,
+      "median_ci95": [
+        181.958,
+        182.44
+      ],
+      "iqr_ms": 2.969,
+      "p95_ms": 1182.076,
+      "p95_ci95": [
+        189.003,
+        1386.434
+      ],
+      "p99_ms": 4933.961,
+      "p99_ci95": [
+        2685.366,
+        8308.869
+      ],
+      "avg_pkts_per_sa": 6.12,
+      "avg_bytes_per_sa": 1044.5,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc8784-ppk_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc9370-mlkem768",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 498,
+      "fail": 2,
+      "median_ms": 265.376,
+      "median_ci95": [
+        265.236,
+        265.659
+      ],
+      "iqr_ms": 3.227,
+      "p95_ms": 1266.422,
+      "p95_ci95": [
+        421.526,
+        1269.286
+      ],
+      "p99_ms": 2774.466,
+      "p99_ci95": [
+        2767.39,
+        5016.789
+      ],
+      "avg_pkts_per_sa": 9.16,
+      "avg_bytes_per_sa": 3594.8,
+      "avg_inter_pkts": 3.09,
+      "avg_skf_frags": 2.08,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc9370-mlkem768_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-classic",
+      "profile": "W3_satellite",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 495,
+      "fail": 5,
+      "median_ms": 724.242,
+      "median_ci95": [
+        724.0,
+        724.606
+      ],
+      "iqr_ms": 4.923,
+      "p95_ms": 3222.109,
+      "p95_ci95": [
+        1724.145,
+        3229.751
+      ],
+      "p99_ms": 5477.637,
+      "p99_ci95": [
+        5474.155,
+        8849.282
+      ],
+      "avg_pkts_per_sa": 6.22,
+      "avg_bytes_per_sa": 1029.3,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-classic_W3_satellite_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc8784-ppk",
+      "profile": "W3_satellite",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 493,
+      "fail": 7,
+      "median_ms": 724.261,
+      "median_ci95": [
+        723.685,
+        724.705
+      ],
+      "iqr_ms": 4.608,
+      "p95_ms": 1726.75,
+      "p95_ci95": [
+        1722.742,
+        3224.272
+      ],
+      "p99_ms": 5492.971,
+      "p99_ci95": [
+        5473.397,
+        8849.885
+      ],
+      "avg_pkts_per_sa": 6.2,
+      "avg_bytes_per_sa": 1067.1,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc8784-ppk_W3_satellite_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc9370-mlkem768",
+      "profile": "W3_satellite",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 490,
+      "fail": 10,
+      "median_ms": 1078.506,
+      "median_ci95": [
+        1078.048,
+        1079.008
+      ],
+      "iqr_ms": 5.647,
+      "p95_ms": 3579.915,
+      "p95_ci95": [
+        2428.626,
+        3583.663
+      ],
+      "p99_ms": 5870.385,
+      "p99_ci95": [
+        5827.339,
+        9204.003
+      ],
+      "avg_pkts_per_sa": 9.57,
+      "avg_bytes_per_sa": 3789.4,
+      "avg_inter_pkts": 3.32,
+      "avg_skf_frags": 2.31,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc9370-mlkem768_W3_satellite_pmtu1420.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-classic",
+      "profile": "W3_satellite",
+      "pmtu": 1280,
+      "runs": 500,
+      "ok": 494,
+      "fail": 6,
+      "median_ms": 723.846,
+      "median_ci95": [
+        723.593,
+        724.13
+      ],
+      "iqr_ms": 4.445,
+      "p95_ms": 3222.239,
+      "p95_ci95": [
+        1725.448,
+        3228.896
+      ],
+      "p99_ms": 5490.876,
+      "p99_ci95": [
+        5475.135,
+        8848.582
+      ],
+      "avg_pkts_per_sa": 6.21,
+      "avg_bytes_per_sa": 1026.6,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-classic_W3_satellite_pmtu1280.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc8784-ppk",
+      "profile": "W3_satellite",
+      "pmtu": 1280,
+      "runs": 500,
+      "ok": 494,
+      "fail": 6,
+      "median_ms": 724.081,
+      "median_ci95": [
+        723.808,
+        724.5
+      ],
+      "iqr_ms": 4.536,
+      "p95_ms": 3224.234,
+      "p95_ci95": [
+        1726.154,
+        4013.164
+      ],
+      "p99_ms": 5551.147,
+      "p99_ci95": [
+        5475.255,
+        8848.623
+      ],
+      "avg_pkts_per_sa": 6.23,
+      "avg_bytes_per_sa": 1072.1,
+      "avg_inter_pkts": 0.0,
+      "avg_skf_frags": 0.0,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc8784-ppk_W3_satellite_pmtu1280.csv"
+    },
+    {
+      "protocol": "IKEv2",
+      "config": "ike-rfc9370-mlkem768",
+      "profile": "W3_satellite",
+      "pmtu": 1280,
+      "runs": 500,
+      "ok": 493,
+      "fail": 7,
+      "median_ms": 1078.327,
+      "median_ci95": [
+        1077.99,
+        1078.623
+      ],
+      "iqr_ms": 5.009,
+      "p95_ms": 3576.847,
+      "p95_ci95": [
+        2081.796,
+        3581.606
+      ],
+      "p99_ms": 8329.478,
+      "p99_ci95": [
+        5827.27,
+        9205.407
+      ],
+      "avg_pkts_per_sa": 9.42,
+      "avg_bytes_per_sa": 3728.1,
+      "avg_inter_pkts": 3.25,
+      "avg_skf_frags": 2.25,
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_ikev2_ike-rfc9370-mlkem768_W3_satellite_pmtu1280.csv"
+    }
+  ],
+  "last_updated_utc": "2026-12-27T13:17:41.293044+00:00"
+}

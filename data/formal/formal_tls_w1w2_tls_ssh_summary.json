@@ -1,0 +1,869 @@
+{
+  "tag": "formal_tls_w1w2",
+  "timestamp_utc": "2026-12-27T01:27:14.462019+00:00",
+  "runs_per_cell": 500,
+  "results": [
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_classic_x25519_ecdsa",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "x25519"
+      ],
+      "median_ms": 23.408,
+      "median_ci95": [
+        23.383,
+        23.437
+      ],
+      "iqr_ms": 0.381,
+      "p95_ms": 24.547,
+      "p95_ci95": [
+        24.326,
+        24.777
+      ],
+      "p99_ms": 26.757,
+      "p99_ci95": [
+        25.766,
+        31.949
+      ],
+      "appdata_median_ms": 34.521,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 380.0,
+        "median_bytes_s2c": 1611.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_classic_x25519_ecdsa_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_hybrid_rfc10024_ecdsa",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 23.823,
+      "median_ci95": [
+        23.779,
+        23.871
+      ],
+      "iqr_ms": 0.538,
+      "p95_ms": 25.919,
+      "p95_ci95": [
+        25.499,
+        26.406
+      ],
+      "p99_ms": 27.062,
+      "p99_ci95": [
+        26.549,
+        28.612
+      ],
+      "appdata_median_ms": 34.971,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 2699.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 5.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_hybrid_rfc10024_ecdsa_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_2cert",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 24.298,
+      "median_ci95": [
+        24.251,
+        24.373
+      ],
+      "iqr_ms": 0.849,
+      "p95_ms": 26.816,
+      "p95_ci95": [
+        26.298,
+        27.156
+      ],
+      "p99_ms": 29.652,
+      "p99_ci95": [
+        27.657,
+        30.539
+      ],
+      "appdata_median_ms": 35.452,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 12232.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_2cert_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_3cert",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 34.059,
+      "median_ci95": [
+        34.009,
+        34.11
+      ],
+      "iqr_ms": 0.715,
+      "p95_ms": 35.425,
+      "p95_ci95": [
+        35.201,
+        35.566
+      ],
+      "p99_ms": 36.348,
+      "p99_ci95": [
+        35.845,
+        36.484
+      ],
+      "appdata_median_ms": 45.18,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16262.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 15.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_3cert_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_2cert",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 34.182,
+      "median_ci95": [
+        34.124,
+        34.244
+      ],
+      "iqr_ms": 0.668,
+      "p95_ms": 35.513,
+      "p95_ci95": [
+        35.372,
+        35.824
+      ],
+      "p99_ms": 36.618,
+      "p99_ci95": [
+        36.131,
+        36.872
+      ],
+      "appdata_median_ms": 45.305,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16179.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 15.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_2cert_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_3cert",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 35.309,
+      "median_ci95": [
+        35.264,
+        35.364
+      ],
+      "iqr_ms": 0.604,
+      "p95_ms": 36.45,
+      "p95_ci95": [
+        36.288,
+        37.029
+      ],
+      "p99_ms": 37.963,
+      "p99_ci95": [
+        37.146,
+        38.878
+      ],
+      "appdata_median_ms": 46.457,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 21760.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 18.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_3cert_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_mitig_mldsa65_resumption",
+      "profile": "W1_fiber",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 100.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 23.105,
+      "median_ci95": [
+        23.075,
+        23.14
+      ],
+      "iqr_ms": 0.401,
+      "p95_ms": 23.897,
+      "p95_ci95": [
+        23.766,
+        24.116
+      ],
+      "p99_ms": 24.785,
+      "p99_ci95": [
+        24.415,
+        26.992
+      ],
+      "appdata_median_ms": 34.185,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1827.0,
+        "median_bytes_s2c": 1631.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.0,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_mitig_mldsa65_resumption_W1_fiber_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_classic_x25519_ecdsa",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "x25519"
+      ],
+      "median_ms": 164.431,
+      "median_ci95": [
+        164.348,
+        164.514
+      ],
+      "iqr_ms": 0.99,
+      "p95_ms": 798.725,
+      "p95_ci95": [
+        462.456,
+        1173.292
+      ],
+      "p99_ms": 1495.927,
+      "p99_ci95": [
+        1183.422,
+        2212.542
+      ],
+      "appdata_median_ms": 246.036,
+      "c5_delta_ms": 614.804,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 380.0,
+        "median_bytes_s2c": 1611.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.17365269461077845,
+        "median_wire_syn_to_appdata_ms": 860.8395200000132
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_classic_x25519_ecdsa_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_hybrid_rfc10024_ecdsa",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 164.864,
+      "median_ci95": [
+        164.813,
+        164.95
+      ],
+      "iqr_ms": 1.004,
+      "p95_ms": 555.224,
+      "p95_ci95": [
+        330.093,
+        1167.058
+      ],
+      "p99_ms": 1492.967,
+      "p99_ci95": [
+        1249.255,
+        3299.538
+      ],
+      "appdata_median_ms": 246.559,
+      "c5_delta_ms": 108.246,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 2699.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 5.0,
+        "mean_retrans_per_hs": 0.2155688622754491,
+        "median_wire_syn_to_appdata_ms": 354.8054875000032
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_hybrid_rfc10024_ecdsa_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_2cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 165.582,
+      "median_ci95": [
+        165.446,
+        165.692
+      ],
+      "iqr_ms": 1.587,
+      "p95_ms": 560.295,
+      "p95_ci95": [
+        361.236,
+        1170.048
+      ],
+      "p99_ms": 1424.583,
+      "p99_ci95": [
+        1313.068,
+        3270.247
+      ],
+      "appdata_median_ms": 247.195,
+      "c5_delta_ms": 83.383,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 12232.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.249500998003992,
+        "median_wire_syn_to_appdata_ms": 163.81161699999325
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_2cert_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_3cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 245.707,
+      "median_ci95": [
+        245.618,
+        245.845
+      ],
+      "iqr_ms": 2.094,
+      "p95_ms": 837.797,
+      "p95_ci95": [
+        540.957,
+        1259.959
+      ],
+      "p99_ms": 1936.382,
+      "p99_ci95": [
+        1410.565,
+        2655.516
+      ],
+      "appdata_median_ms": 327.446,
+      "c5_delta_ms": 83.282,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16262.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 15.0,
+        "mean_retrans_per_hs": 0.3033932135728543,
+        "median_wire_syn_to_appdata_ms": 244.1635919999996
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_3cert_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_2cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 246.168,
+      "median_ci95": [
+        246.081,
+        246.306
+      ],
+      "iqr_ms": 1.438,
+      "p95_ms": 420.699,
+      "p95_ci95": [
+        328.539,
+        889.62
+      ],
+      "p99_ms": 1509.273,
+      "p99_ci95": [
+        1278.564,
+        2432.97
+      ],
+      "appdata_median_ms": 328.113,
+      "c5_delta_ms": 83.16,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16179.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 15.0,
+        "mean_retrans_per_hs": 0.24151696606786427,
+        "median_wire_syn_to_appdata_ms": 244.95292199999597
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_2cert_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_3cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 248.145,
+      "median_ci95": [
+        247.983,
+        248.253
+      ],
+      "iqr_ms": 1.757,
+      "p95_ms": 646.802,
+      "p95_ci95": [
+        544.522,
+        1274.097
+      ],
+      "p99_ms": 1486.343,
+      "p99_ci95": [
+        1377.18,
+        2681.678
+      ],
+      "appdata_median_ms": 330.015,
+      "c5_delta_ms": 78.967,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 21760.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 18.0,
+        "mean_retrans_per_hs": 0.2694610778443114,
+        "median_wire_syn_to_appdata_ms": 408.98242000000096
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_3cert_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_mitig_mldsa65_resumption",
+      "profile": "W2_rural4g",
+      "pmtu": 1500,
+      "runs": 500,
+      "ok": 498,
+      "fail": 2,
+      "reused_pct": 99.6,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 164.466,
+      "median_ci95": [
+        164.388,
+        164.57
+      ],
+      "iqr_ms": 1.063,
+      "p95_ms": 472.381,
+      "p95_ci95": [
+        252.231,
+        831.565
+      ],
+      "p99_ms": 1183.172,
+      "p99_ci95": [
+        1172.025,
+        2218.008
+      ],
+      "appdata_median_ms": 246.376,
+      "c5_delta_ms": 441.998,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1827.0,
+        "median_bytes_s2c": 1631.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.2055888223552894,
+        "median_wire_syn_to_appdata_ms": 688.3742504999973
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_mitig_mldsa65_resumption_W2_rural4g_pmtu1500.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_classic_x25519_ecdsa",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "x25519"
+      ],
+      "median_ms": 164.628,
+      "median_ci95": [
+        164.507,
+        164.745
+      ],
+      "iqr_ms": 1.492,
+      "p95_ms": 1164.942,
+      "p95_ci95": [
+        182.005,
+        1174.109
+      ],
+      "p99_ms": 1360.13,
+      "p99_ci95": [
+        1187.289,
+        2503.609
+      ],
+      "appdata_median_ms": 246.393,
+      "c5_delta_ms": null,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 380.0,
+        "median_bytes_s2c": 1611.0,
+        "median_segs_c2s": 4.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.21357285429141717,
+        "median_wire_syn_to_appdata_ms": null
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_classic_x25519_ecdsa_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_hybrid_rfc10024_ecdsa",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 165.32,
+      "median_ci95": [
+        165.224,
+        165.445
+      ],
+      "iqr_ms": 1.338,
+      "p95_ms": 820.277,
+      "p95_ci95": [
+        275.297,
+        1186.437
+      ],
+      "p99_ms": 1477.536,
+      "p99_ci95": [
+        1261.269,
+        2312.522
+      ],
+      "appdata_median_ms": 247.199,
+      "c5_delta_ms": 107.235,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 2699.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 5.0,
+        "mean_retrans_per_hs": 0.17764471057884232,
+        "median_wire_syn_to_appdata_ms": 354.43436599999956
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_hybrid_rfc10024_ecdsa_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_2cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 166.248,
+      "median_ci95": [
+        166.086,
+        166.359
+      ],
+      "iqr_ms": 1.975,
+      "p95_ms": 1173.2,
+      "p95_ci95": [
+        544.724,
+        1190.173
+      ],
+      "p99_ms": 2559.447,
+      "p99_ci95": [
+        1416.272,
+        3328.763
+      ],
+      "appdata_median_ms": 248.06,
+      "c5_delta_ms": 83.577,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 12232.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 12.0,
+        "mean_retrans_per_hs": 0.3852295409181637,
+        "median_wire_syn_to_appdata_ms": 164.4834420000052
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_2cert_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa44_3cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 246.435,
+      "median_ci95": [
+        246.322,
+        246.524
+      ],
+      "iqr_ms": 1.48,
+      "p95_ms": 1257.268,
+      "p95_ci95": [
+        723.92,
+        1419.153
+      ],
+      "p99_ms": 2448.943,
+      "p99_ci95": [
+        1437.159,
+        3474.17
+      ],
+      "appdata_median_ms": 328.308,
+      "c5_delta_ms": 83.094,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16262.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 15.0,
+        "mean_retrans_per_hs": 0.31137724550898205,
+        "median_wire_syn_to_appdata_ms": 245.21312249999383
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa44_3cert_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_2cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 246.55,
+      "median_ci95": [
+        246.446,
+        246.663
+      ],
+      "iqr_ms": 1.806,
+      "p95_ms": 1252.658,
+      "p95_ci95": [
+        582.202,
+        1413.617
+      ],
+      "p99_ms": 2602.369,
+      "p99_ci95": [
+        1511.666,
+        3439.342
+      ],
+      "appdata_median_ms": 328.408,
+      "c5_delta_ms": 2.512,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 16179.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 16.0,
+        "mean_retrans_per_hs": 0.3013972055888224,
+        "median_wire_syn_to_appdata_ms": 325.89633900001047
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_2cert_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_fullpq_mldsa65_3cert",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 499,
+      "fail": 1,
+      "reused_pct": 0.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 247.992,
+      "median_ci95": [
+        247.831,
+        248.052
+      ],
+      "iqr_ms": 1.885,
+      "p95_ms": 661.143,
+      "p95_ci95": [
+        433.887,
+        1252.483
+      ],
+      "p99_ms": 2516.089,
+      "p99_ci95": [
+        1280.852,
+        2644.25
+      ],
+      "appdata_median_ms": 329.874,
+      "c5_delta_ms": 79.159,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1556.0,
+        "median_bytes_s2c": 21760.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 19.0,
+        "mean_retrans_per_hs": 0.27345309381237526,
+        "median_wire_syn_to_appdata_ms": 409.03301150001425
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_fullpq_mldsa65_3cert_W2_rural4g_pmtu1420.csv"
+    },
+    {
+      "protocol": "TLS1.3",
+      "config": "tls_mitig_mldsa65_resumption",
+      "profile": "W2_rural4g",
+      "pmtu": 1420,
+      "runs": 500,
+      "ok": 500,
+      "fail": 0,
+      "reused_pct": 100.0,
+      "negotiated_groups": [
+        "X25519MLKEM768"
+      ],
+      "median_ms": 164.476,
+      "median_ci95": [
+        164.402,
+        164.569
+      ],
+      "iqr_ms": 0.875,
+      "p95_ms": 546.652,
+      "p95_ci95": [
+        416.105,
+        853.956
+      ],
+      "p99_ms": 1316.456,
+      "p99_ci95": [
+        1173.822,
+        3216.292
+      ],
+      "appdata_median_ms": 246.265,
+      "c5_delta_ms": 869.165,
+      "pcap": {
+        "streams_captured": 501,
+        "median_bytes_c2s": 1827.0,
+        "median_bytes_s2c": 1631.0,
+        "median_segs_c2s": 5.0,
+        "median_segs_s2c": 4.0,
+        "mean_retrans_per_hs": 0.20758483033932135,
+        "median_wire_syn_to_appdata_ms": 1115.429996500012
+      },
+      "csv": "/opt/pqc_lab/data/formal/raw/formal_tls_w1w2_tls_mitig_mldsa65_resumption_W2_rural4g_pmtu1420.csv"
+    }
+  ],
+  "last_updated_utc": "2026-12-27T02:19:57.038440+00:00"
+}

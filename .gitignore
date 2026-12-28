@@ -1,0 +1,21 @@
+# VM disk images & packet captures
+*.iso
+*.vhdx
+*.vhd
+*.pcap
+*.pcapng
+*.msi
+*.exe
+
+# Python & C build artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+tls_bench_client
+tls_bench_server
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.log

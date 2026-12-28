@@ -1,0 +1,4 @@
+﻿sample_1: cpu-load: 16% | free-memory: 16.4MiB
+sample_2: cpu-load: 91% | free-memory: 16.9MiB
+sample_3: cpu-load: 96% | free-memory: 17.1MiB
+sample_4: cpu-load: 94% | free-memory: 15.7MiB
